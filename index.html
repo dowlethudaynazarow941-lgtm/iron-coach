@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IRON COACH — Программы тренировок</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0b0d10;
+      --card: #14181f;
+      --border: rgba(255, 255, 255, 0.1);
+      --text: #f4f6f8;
+      --muted: #9aa3b2;
+      --accent: #ef4444;
+      --accent-hover: #dc2626;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    .wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding: 18px 0;
+      position: sticky;
+      top: 0;
+      background: rgba(11, 13, 16, 0.92);
+      backdrop-filter: blur(8px);
+      z-index: 10;
+    }
+    .nav { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+    .logo { font-weight: 900; letter-spacing: 0.08em; font-size: 20px; }
+    .logo span { color: var(--accent); }
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 700;
+      padding: 11px 18px;
+      border-radius: 10px;
+      border: 0;
+      cursor: pointer;
+    }
+    .btn:hover { background: var(--accent-hover); }
+    .hero { padding: 64px 0 40px; }
+    .hero h1 { font-size: clamp(32px, 6vw, 54px); font-weight: 900; line-height: 1.08; margin-bottom: 16px; }
+    .hero p { color: var(--muted); max-width: 620px; font-size: 17px; margin-bottom: 24px; }
+    .section { padding: 48px 0; }
+    .section h2 { font-size: 28px; font-weight: 800; margin-bottom: 20px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .price { font-size: 30px; font-weight: 900; color: #fff; margin: 8px 0; }
+    .card ul { list-style: none; color: var(--muted); font-size: 14px; display: grid; gap: 8px; }
+    .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+    .step { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 20px; }
+    .step strong { display: block; margin-bottom: 6px; font-size: 16px; }
+    .step p { color: var(--muted); font-size: 14px; }
